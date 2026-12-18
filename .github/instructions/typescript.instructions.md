@@ -53,7 +53,7 @@ applyTo: "**/*.{ts,tsx,js,jsx,mjs}"
 ## Documentation
 
 - Add documentation for classes, functions, and types using JSDoc style comments, and use markdown files for higher-level documentation, such as architecture, design decisions, and usage guides
-- Architecture decisions and design decisions must be documented in the docs/ folder, and the documentation file name must use the shared timestamp format from `.github/instructions.md`: YYYY-MM-DD--HH-ii-ss-<description>.md
+- Architecture decisions and design decisions must be documented in the docs/ folder, and the documentation file name must use the shared timestamp format from `.github/instructions/docs.instructions.md`: YYYY-MM-DD--HH-ii-ss-<description>.md
 - If you add an example to the documentation, please add it to the same folder, same datetime, but the filename should end with "-EXAMPLE.md"
 
 ## Planning artifacts

@@ -8,7 +8,7 @@ Format: `<KEY>: <type>(<scope>): <summary>` (work belongs to a Jira ticket) or `
 
 ## Documentation artifacts
 
-After every chat that implements code, write a change summary to `docs/history/<YYYY-MM-DD--HH-ii-ss>-<short-description>.md`. Implementation plans go to `docs/plans/<ts>-<desc>-plan.md` — never to `docs/history/`. Filenames: English, lowercase ASCII kebab-case. Milestone and specs-maintenance rules: see `.github/instructions.md` (attach when relevant).
+After every chat that discusses a plan or implements code, write a change summary to `docs/history/<YYYY-MM-DD--HH-ii-ss>-<short-description>.md`. Implementation plans go to `docs/plans/<YYYY-MM-DD--HH-ii-ss>-<desc>-plan.md` — never to `docs/history/`. Filenames: English, lowercase ASCII kebab-case. Plan-mode session storage (`plan.md` in the session workspace) is only a working copy: as soon as a plan is approved, copy it into `docs/plans/` before implementation — never keep plans only in transient memory. Milestone and specs-maintenance rules: `.github/instructions/docs.instructions.md` (loaded for all files).
 
 ## Commands (repo root)
 

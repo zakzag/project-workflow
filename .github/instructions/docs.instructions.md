@@ -1,8 +1,19 @@
-# Instructions
+---
+applyTo: "**"
+---
 
-## Documentation
+# Documentation artifacts & commit titles
 
-After every chat that discusses a plan or implements code, write a change summary to `docs/history/<YYYY-MM-DD--HH-ii-ss>-<short-description>.md`. Plans go to `docs/plans/<ts>-<short-desc>-plan.md` — never to `docs/history/`. Filenames: English, lowercase ASCII kebab-case. Never keep plans only in transient VS Code Copilot memory.
+## Documentation (mandatory, always)
+
+After every chat that **discusses a plan or implements code**, write a change summary to `docs/history/<YYYY-MM-DD--HH-ii-ss>-<short-description>.md`.
+
+**Plans** go to `docs/plans/<YYYY-MM-DD--HH-ii-ss>-<short-desc>-plan.md` — never to `docs/history/`. Filenames: English, lowercase ASCII kebab-case.
+
+- When a plan is approved (exit plan mode), copy the final plan into `docs/plans/` **before** starting implementation.
+- Plan-mode session storage (`plan.md` in the session workspace) is only a working copy — it is **never** the place where a plan is kept. Always mirror it into `docs/plans/`.
+- Never keep plans only in transient VS Code Copilot memory.
+- The same rule applies to every plan: feature, refactor, migration, design decision.
 
 ## Commit / PR titles (every branch, PR titles, squash-merge titles)
 

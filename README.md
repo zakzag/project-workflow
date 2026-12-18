@@ -46,6 +46,15 @@ pnpm --filter @project-workflow/server start
 
 The server listens on `http://127.0.0.1:3000` by default. Override with `HOST`, `PORT`, or `WEB_DIST_DIR`.
 
+## Web UI design system
+
+`packages/web` uses **shadcn/ui on Tailwind CSS 4** (Radix primitives, `nova` preset).
+
+- Design tokens (colors, radii, dark/light themes) live in `src/styles/tokens.css`; Tailwind maps them in `src/styles.css` via `@theme inline`.
+- UI primitives live in `src/components/ui/` and are added with `pnpm --filter @project-workflow/web dlx shadcn@latest add <component>`.
+- Components never use color literals or arbitrary color values; styles come from the token layer only (see `.github/instructions/react.instructions.md` §6).
+- Tests use Vitest + Testing Library (`pnpm --filter @project-workflow/web test`); mocks live in `src/test/mocks/`.
+
 ## IDE integrations
 
 The IDE wrappers contain embedding code only. Build the shared client before packaging either IDE:
