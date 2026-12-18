@@ -1,0 +1,37 @@
+{
+  "name": "project-workflow-vscode",
+  "displayName": "Project Workflow",
+  "description": "Embeds the shared Project Workflow web panel in VS Code.",
+  "version": "0.0.0",
+  "private": true,
+  "publisher": "project-workflow",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:projectWorkflow.openPanel"
+  ],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "projectWorkflow.openPanel",
+        "title": "Project Workflow: Open Panel"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/sync-web.mjs",
+    "dev": "tsc -p tsconfig.json --watch --preserveWatchOutput",
+    "lint": "eslint src scripts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@project-workflow/web": "workspace:*",
+    "@types/node": "^26.6.12",
+    "@types/vscode": "1.90.0"
+  }
+}

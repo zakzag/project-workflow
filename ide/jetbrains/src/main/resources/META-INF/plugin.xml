@@ -1,0 +1,19 @@
+<idea-plugin>
+  <id>com.projectworkflow.jetbrains</id>
+  <name>Project Workflow</name>
+  <vendor>Project Workflow</vendor>
+  <description><![CDATA[
+    Embeds the shared Project Workflow web panel into WebStorm and other JetBrains IDEs.
+  ]]></description>
+
+  <depends>com.intellij.modules.platform</depends>
+
+  <extensions defaultExtensionNs="com.intellij">
+    <toolWindow
+      id="Project Workflow"
+      anchor="right"
+      factoryClass="com.projectworkflow.jetbrains.ProjectWorkflowToolWindowFactory"
+      canCloseContents="true"
+    />
+  </extensions>
+</idea-plugin>

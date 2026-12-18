@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.turbo/
+*.tsbuildinfo
+
+.env
+.env.*
+!.env.example
+
+.gradle/
+.intellijPlatform/
+build/
+
+ide/vscode/media/web/
